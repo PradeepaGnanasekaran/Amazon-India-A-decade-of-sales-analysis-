@@ -37,6 +37,23 @@ The repository provides a **single source of truth** for all deliverables: code,
    seaborn
    scikit-learn
 
+  ---
+
+   ### 2️⃣ Power BI Dashboard
+
+1. **Download and open the Power BI report:**  
+   [🔗 **Download PBIX File**](https://drive.google.com/file/d/1gm7PgGGVRcGMYSasWTQ_g9tySz_fvufm/view?usp=drive_link)  
+
+2. Open the `.pbix` file in **Power BI Desktop**.
+
+3. Explore these dashboards:
+   - **Operations Dashboard:** Delivery metrics and logistics analysis  
+   - **Customer Analytics:** Segmentation, retention, and product ratings  
+   - **Seasonal Planning:** Forecasted demand and inventory planning  
+   - **Command Center:** Executive-level KPIs and alerts  
+
+---
+
 ## 📝 Notes
 - The `.pbix` file is stored on **Google Drive** because of GitHub size limitations.  
 - The **Google Colab notebook** link allows reviewers to view and run the code live.  
